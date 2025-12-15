@@ -1,0 +1,489 @@
+/* Base */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Georgia', serif;
+    background: #242632;
+    color: #ffffff;
+    overflow-x: hidden;
+}
+
+/* Navbar */
+.navbar {
+    background: #242632;
+    padding: 15px 0;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 1px 2px #ffffff;
+}
+
+.nav-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 22px;
+    font-style: italic;
+    font-weight: 500;
+}
+
+.nav-menu {
+    display: flex;
+    list-style: none;
+    gap: 45px;
+}
+
+.nav-menu a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 15px;
+    transition: opacity 0.3s;
+}
+
+.nav-menu a:hover {
+    opacity: 0.7;
+}
+
+.hamburger {
+    display: none;
+    flex-direction: column;
+    cursor: pointer;
+    gap: 5px;
+}
+
+.hamburger span {
+    width: 25px;
+    height: 3px;
+    background: #ffffff;
+}
+
+/* Hero */
+.hero {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 120px 20px 100px;
+    background: #242632;
+}
+
+.hero-content {
+    max-width: 800px;
+}
+
+.hero-title {
+    font-size: 36px;
+    font-weight: 600;
+    margin-bottom: 15px;
+    letter-spacing: 1px;
+}
+
+.hero-subtitle {
+    font-size: 36px;
+    font-weight: 400;
+    margin-bottom: 25px;
+}
+
+.hero-text {
+    font-size: 16px;
+    color: #b0b0b0;
+    margin-bottom: 45px;
+}
+
+/* Tombol Get Start */
+.hero-btn {
+    padding: 11px 32px;
+    background: transparent;
+    border: 1.5px solid #ffffff;
+    color: #ffffff;
+    font-size: 15px;
+    cursor: pointer;
+    border-radius: 20px;
+    transition: all 0.3s;
+    font-family: inherit;
+}
+
+.hero-btn:hover {
+    background: #ffffff;
+    color: #252d3a;
+}
+
+/* About */
+.about {
+    padding: 100px 20px;
+    background: #242632;
+}
+
+.about-container {
+    max-width: 850px;
+    margin: 0 auto;
+}
+
+.about-box {
+    background: #393C4E;
+    border-radius: 18px;
+    padding: 55px 60px;
+    display: flex;
+    align-items: center;
+    gap: 55px;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 0,1px 1px #ffffff;
+}
+
+.about-avatar {
+    flex-shrink: 0;
+}
+
+.about-avatar img {
+    width: 200px;
+    height: 200px;
+    object-fit: contain;
+}
+
+.about-text h3 {
+    font-size: 26px;
+    margin-bottom: 18px;
+    font-weight: 500;
+}
+
+.about-text p {
+    font-size: 15px;
+    line-height: 1.7;
+    color: #d0d0d0;
+    margin-bottom: 28px;
+}
+
+.cv-btn {
+    padding: 9px 28px;
+    background: transparent;
+    border: 3px solid #5E6799;
+    color: #ffffff;
+    font-size: 14px;
+    cursor: pointer;
+    border-radius: 20px;
+    transition: all 0.3s;
+    font-family: inherit;
+
+}
+
+.cv-btn:hover {
+    border-color: #ffffff;
+    background: rgba(255, 255, 255, 0.05);
+}
+
+/* Skills Section */
+.skills {
+    padding: 100px 20px;
+    background: #393C4E;
+}
+
+.skills-container {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 34px;
+    margin-bottom: 70px;
+    font-weight: 500;
+}
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 35px;
+    padding: 0 20px;
+}
+
+.skill-item {
+    text-align: center;
+}
+
+.skill-box {
+    background: #575B72;
+    border-radius: 14px;
+    padding: 32px 25px;
+    margin-bottom: 12px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 130px;
+    border: 1px solid rgba(255, 255, 255, 0.06);
+    transition: transform 0.3s;
+    gap: 12px;
+}
+
+.skill-box:hover {
+    transform: translateY(-5px);
+}
+
+.skill-box img {
+    max-width: 75px;
+    max-height: 75px;
+    object-fit: contain;
+    border-radius: 20px;
+}
+
+.skill-item p {
+    font-size: 15px;
+    color: #ffffff;
+}
+
+/* Projects */
+.projects {
+    padding: 100px 20px;
+    background: #242632;
+}
+
+.projects-container {
+    max-width: 1050px;
+    margin: 0 auto;
+}
+
+.section-subtitle {
+    text-align: center;
+    color: #b0b0b0;
+    font-size: 15px;
+    margin-bottom: 50px;
+    margin-top: -40px;
+}
+
+.project-row {
+    background: #393C4E;
+    border-radius: 20px;
+    padding: 45px 50px;
+    margin-bottom: 35px;
+    display: flex;
+    align-items: center;
+    gap: 60px;
+    border: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.project-row.reverse {
+    flex-direction: row-reverse;
+}
+
+.project-text {
+    flex: 1;
+}
+
+.project-text h3 {
+    font-size: 24px;
+    margin-bottom: 16px;
+    font-weight: 500;
+}
+
+.project-text p {
+    font-size: 14px;
+    line-height: 1.7;
+    color: #d0d0d0;
+}
+
+.btn-github {
+    padding: 30px 10px;
+    margin-right: 80px;
+}
+
+.btn-github a {
+    color: #ffffff;
+}
+
+.project-img {
+    flex: 1;
+    max-width: 280px;
+}
+
+.project-img img {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+    object-fit: cover;
+}
+
+
+/* Contact */
+.contact {
+    padding: 100px 20px 50px;
+    background: #393C4E;
+}
+
+.contact-container {
+    max-width: 750px;
+    margin: 0 auto;
+}
+
+.contact-box {
+    background: #2d2f3d;
+    border-radius: 20px;
+    padding: 45px 50px;
+    position: relative;
+    margin-bottom: 50px;
+    bottom: 20px;
+    box-shadow: 0 0,1px 1px;
+}
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    max-width: 480px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    padding: 14px 18px;
+    background: #2d2f3d;
+    border: 1px solid #7C809D;
+    border-radius: 20px;
+    color: #ffffff;
+    font-size: 14px;
+    font-family: inherit;
+}
+
+.contact-form input::placeholder,
+.contact-form textarea::placeholder {
+    color: #7a7a7a;
+}
+
+.contact-form textarea {
+    resize: vertical;
+}
+
+.submit-btn {
+    padding: 11px 28px;
+    background: #2d2f3d;
+    border: none;
+    color: #ffffff;
+    font-size: 15px;
+    cursor: pointer;
+    border-radius: 20px;
+    align-self: flex-start;
+    transition: background 0.3s;
+    font-family: inherit;
+    border: 1px solid #7C809D;
+}
+
+.submit-btn:hover {
+    background: #5a6f8a;
+}
+
+.contact-mascot {
+    position: absolute;
+    bottom: 45px;
+    right: 15px;
+}
+
+.contact-mascot img {
+    width: 200px;
+    height: 300px;
+    object-fit: contain;
+}
+
+.contact-title {
+    text-align: center;
+    font-size: 16px;
+    margin-bottom: 22px;
+}
+
+.social-icons {
+    display: flex;
+    justify-content: center;
+    gap: 28px;
+}
+
+.social-icons a {
+    font-size: 26px;
+    text-decoration: none;
+    transition: transform 0.3s, opacity 0.3s;
+    opacity: 0.8;
+}
+
+.social-icons a:hover {
+    transform: scale(1.15);
+    opacity: 1;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .hamburger {
+        display: flex;
+    }
+
+    .nav-menu {
+        position: fixed;
+        top: 62px;
+        right: -100%;
+        width: 100%;
+        height: calc(100vh - 62px);
+        background: rgba(30, 38, 48, 0.98);
+        flex-direction: column;
+        align-items: center;
+        padding: 50px 0;
+        transition: right 0.3s;
+        gap: 35px;
+    }
+
+    .nav-menu.active {
+        right: 0;
+    }
+
+    .hero-title {
+        font-size: 38px;
+    }
+
+    .hero-subtitle {
+        font-size: 26px;
+    }
+
+    .about-box {
+        flex-direction: column;
+        text-align: center;
+        padding: 40px 30px;
+        gap: 35px;
+    }
+
+    .skills-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 25px;
+    }
+
+    .project-row,
+    .project-row.reverse {
+        flex-direction: column;
+        padding: 35px 25px;
+        gap: 30px;
+    }
+
+    .project-img {
+        max-width: 100%;
+    }
+
+    .contact-box {
+        padding: 35px 25px;
+    }
+
+    .contact-mascot {
+        width: 70px;
+        right: 25px;
+        bottom: 20px;
+    }
+
+    .contact-mascot img {
+        width: 70px;
+    }
+}

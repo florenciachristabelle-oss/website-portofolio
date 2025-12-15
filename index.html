@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Florencia - Portfolio</title>
+    <link rel="stylesheet" href="css\style.css">
+    <script src="https://unpkg.com/feather-icons"></script>
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">Florencia</div>
+            <div class="hamburger" onclick="toggleMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Project</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- bagian hero -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">Florencia</h1>
+            <h2 class="hero-subtitle">Portofolio Website</h2>
+            <p class="hero-text">Frontend Developer</p>
+            <button class="hero-btn">Get Started</button>
+        </div>
+    </section>
+
+    <!-- bagian about -->
+    <section class="about" id="about">
+        <div class="about-container">
+            <div class="about-box">
+                <div class="about-avatar">
+                    <img src="Asets/images__1_-removebg-preview.png" alt="Avatar">
+                </div>
+                <div class="about-text">
+                    <h3>I'm Florencia</h3>
+                    <p>I am a website designer. I focused on create website designs with creativity and technology.</p>
+                    <button class="cv-btn">Download CV</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="skills" id="skills">
+        <div class="skills-container">
+            <h2 class="section-title">My Skill</h2>
+            <div class="skills-grid">
+                <div class="skill-item">
+                    <div class="skill-box">
+                        <img src="Asets/images (2).jpg" alt="AlightMotion">
+                        <p>AlightMotion</p>
+                    </div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-box">
+                        <img src="Asets/Unofficial_JavaScript_logo_2.svg.png" alt="Javascript">
+                    <p>Javascript</p>
+                    </div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-box">
+                        <img src="Asets/images.png" alt="Typescript">
+                    <p>Typescript</p>
+                    </div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-box">
+                        <img src="Asets/CapCut-Logo-video-editing-transparent-PNG-image.png" alt="CapCut">
+                    <p>CapCut</p>
+                    </div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-box">
+                        <img src="Asets/Adobe_Illustrator_CC_icon.svg.png" alt="Adobe Illustrator">
+                    <p>Adobe Illustrator</p>
+                    </div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-box">
+                        <img src="Asets/de21c083f6ce8ba6ff2b8075424523ab.jpg" alt="Figma">
+                    <p>Figma</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- bagian project -->
+    <section class="projects" id="projects">
+        <div class="projects-container">
+            <h2 class="section-title">My Project</h2>
+            <p class="section-subtitle">These are the project that i made.</p>
+            
+            <!-- Project 1 -->
+            <div class="project-row">
+                <div class="project-text">
+                    <h3>My Project 1</h3>
+                    <p>Tracing character using Adobe Illustrator. In this project, I traced a character from anime manga "Kyo-nyanity".</p>
+                </div>
+                <div class="project-img">
+                    <img src="Asets/Screenshot 2025-09-04 201733.png" alt="Project 1">
+                </div>
+            </div>
+
+            <!-- Project 2 -->
+            <div class="project-row reverse">
+                <div class="project-img">
+                    <img src="Asets/6183632444221754174.jpg" alt="Project 2">
+                </div>
+                <div class="project-text">
+                    <h3>My Project 2</h3>
+                    <p>Class Logo using AlightMotion. In this project, I made a logo for my class X RPL 4.</p>
+                </div>
+            </div>
+
+            <!-- Project 3 -->
+            <div class="project-row">
+                <div class="project-text">
+                    <h3>My Project 3</h3>
+                    <p>Poster about "Stop Bullying!" using Adobe Illustrator. In this project, I made a poster for a school project themed "Social Anti-Bullying".</p>
+                    <div class="btn-github">
+                        <a href="https://github.com/username"><i data-feather="arrow-right"></i></a>
+                    </div>
+                </div>
+                <div class="project-img">
+                    <img src="Asets/Screenshot 2025-08-23 002930.png" alt="Project 3">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="contact" id="contact">
+        <div class="contact-container">
+            <div class="contact-box">
+                <form class="contact-form">
+                    <input type="text" placeholder="Name" required>
+                    <input type="email" placeholder="Email" required>
+                    <textarea placeholder="Message" rows="4" required></textarea>
+                    <button type="submit" class="submit-btn">Send</button>
+                </form>
+                <div class="contact-mascot">
+                    <img src="Asets/images__1_-removebg-preview.png" alt="Mascot">
+                </div>
+            </div>
+            <p class="contact-title">Let's Connect To My Social Media</p>
+            <div class="social-icons">
+                <a href="https://instagram.com/username" target="_blank">📷</a>
+                <a href="https://tiktok.com/@username" target="_blank">🎵</a>
+                <a href="https://github.com/username" target="_blank">💻</a>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+
+    <script>
+      feather.replace();
+    </script>
+</body>
+</html>
